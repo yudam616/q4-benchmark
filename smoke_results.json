@@ -1,0 +1,26 @@
+{
+  "vLLM": {
+    "requests": 10,
+    "success_rate": 1.0,
+    "p50_latency_s": 0.1697637500037672,
+    "p95_latency_s": 0.17282944741455142,
+    "mean_latency_s": 0.16254290820215828,
+    "output_tokens": 240,
+    "output_tokens_per_s": 147.65331976311546,
+    "goodput_rps": 6.152221656796478,
+    "slo_s": 1.0,
+    "errors": []
+  },
+  "Friendli Engine": {
+    "requests": 10,
+    "success_rate": 1.0,
+    "p50_latency_s": 0.051023937499849126,
+    "p95_latency_s": 0.054824585752794516,
+    "mean_latency_s": 0.04981689190026373,
+    "output_tokens": 240,
+    "output_tokens_per_s": 481.76429890586866,
+    "goodput_rps": 20.073512454411194,
+    "slo_s": 1.0,
+    "errors": []
+  }
+}
